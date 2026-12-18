@@ -1,19 +1,42 @@
-# HomeServices
+<div align="center">
 
-An Arabic-first (RTL) marketplace that connects customers in Syria with verified home-service
-providers: electricians, plumbers, painters, AC and refrigerator technicians, furniture movers,
-cooks, home cleaners and general maintenance.
+# 🏠 HomeServices
 
-Customers search by service, area, price and rating, send a request with an address and a
-preferred time slot, follow it step by step, and review the provider once the job is done.
-Providers manage a professional profile, prices and work areas, and handle incoming requests.
-Admins verify providers and moderate the platform.
+**خدماتك المنزلية بثقة — منصة عربية تربط العملاء بمقدّمي خدمات المنزل الموثّقين في سوريا**
+
+An Arabic-first (RTL) marketplace that connects customers in Syria with verified home-service providers.
+
+[![.NET 9](https://img.shields.io/badge/.NET-9.0-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET_Core-MVC-5C2D91?logo=dotnet&logoColor=white)](https://learn.microsoft.com/aspnet/core/mvc/overview)
+[![EF Core 9](https://img.shields.io/badge/EF_Core-9-6DB33F)](https://learn.microsoft.com/ef/core/)
+[![SQL Server](https://img.shields.io/badge/SQL_Server-LocalDB-CC2927?logo=microsoftsqlserver&logoColor=white)](https://learn.microsoft.com/sql/database-engine/configure-windows/sql-server-express-localdb)
+[![Bootstrap 5 RTL](https://img.shields.io/badge/Bootstrap-5_RTL-7952B3?logo=bootstrap&logoColor=white)](https://getbootstrap.com/docs/5.3/getting-started/rtl/)
+[![Arabic RTL](https://img.shields.io/badge/UI-Arabic_%28RTL%29-0E5E6F)](#conventions)
+
+[Features](#features) · [Screenshots](#screenshots) · [Getting started](#getting-started-local-development) · [Deploying](#deploying-to-production)
+
+<br/>
+
+<img src="docs/screenshots/home.png" alt="HomeServices home page" width="100%" />
+
+</div>
+
+<br/>
+
+Electricians, plumbers, painters, AC and refrigerator technicians, furniture movers, cooks, home
+cleaners and general maintenance — all in one place.
+
+- **Customers** search by service, area, price and rating, send a request with an address and a
+  preferred time slot, follow it step by step, and review the provider once the job is done.
+- **Providers** manage a professional profile, prices and work areas, and handle incoming requests.
+- **Admins** verify providers and moderate the platform.
 
 ---
 
 ## Contents
 
 - [Features](#features)
+- [Screenshots](#screenshots)
 - [Tech stack](#tech-stack)
 - [Architecture](#architecture)
 - [Getting started (local development)](#getting-started-local-development)
@@ -62,6 +85,113 @@ Admins verify providers and moderate the platform.
 - In-app notifications for every order event, new reviews and verification decisions, with a header
   bell, unread badge (polled every minute) and a notifications page.
 - Contact details and the full address are revealed to the other party only after acceptance.
+
+---
+
+## Screenshots
+
+> The screenshots use demo data: every name, phone number and address is made up.
+
+### Visitors
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/search.png" alt="Provider search with filters" /></td>
+    <td width="50%"><img src="docs/screenshots/provider-profile.png" alt="Public provider profile" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Provider search</b> — filters, sorting and verified badges</td>
+    <td align="center"><b>Provider profile</b> — rating, services and prices</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/categories.png" alt="Service categories" /></td>
+    <td><img src="docs/screenshots/register.png" alt="Registration page" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Service categories</b></td>
+    <td align="center"><b>Registration</b> — customer or provider account</td>
+  </tr>
+</table>
+
+### Customers
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/booking.png" alt="Booking form" /></td>
+    <td width="50%"><img src="docs/screenshots/customer-order-details.png" alt="Order details with status stepper" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Booking form</b> — service, area, date and time slot</td>
+    <td align="center"><b>Order tracking</b> — status stepper and contact after acceptance</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/customer-orders.png" alt="My orders" /></td>
+    <td><img src="docs/screenshots/notifications.png" alt="Notifications" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>My orders</b></td>
+    <td align="center"><b>Notifications</b></td>
+  </tr>
+</table>
+
+### Providers
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/provider-dashboard.png" alt="Provider dashboard" /></td>
+    <td width="50%"><img src="docs/screenshots/provider-orders.png" alt="Incoming orders" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Dashboard</b> — verification status and profile checklist</td>
+    <td align="center"><b>Incoming orders</b></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/screenshots/provider-services.png" alt="Services and prices" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>Services and prices</b></td>
+  </tr>
+</table>
+
+### Admin panel
+
+<table>
+  <tr>
+    <td colspan="2"><img src="docs/screenshots/admin-dashboard.png" alt="Admin overview" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>Overview</b> — KPIs and order-status breakdown</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/admin-providers.png" alt="Provider verification" /></td>
+    <td width="50%"><img src="docs/screenshots/admin-orders.png" alt="Order browser" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Provider verification</b></td>
+    <td align="center"><b>Order browser</b></td>
+  </tr>
+</table>
+
+### Mobile
+
+<table>
+  <tr>
+    <td width="33%"><img src="docs/screenshots/mobile-home.png" alt="Mobile home page" /></td>
+    <td width="33%"><img src="docs/screenshots/mobile-search.png" alt="Mobile search" /></td>
+    <td width="33%"><img src="docs/screenshots/mobile-profile.png" alt="Mobile provider profile" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Home</b></td>
+    <td align="center"><b>Search</b></td>
+    <td align="center"><b>Provider profile</b></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Full home page</b></summary>
+<br/>
+<img src="docs/screenshots/home-full.png" alt="Full home page" width="100%" />
+</details>
 
 ---
 
